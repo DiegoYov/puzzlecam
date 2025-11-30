@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AR Puzzle - MediaPipe</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- MediaPipe Dependencies -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/control_utils/control_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Input for uploading image -->
+        <div class="controls">
+            <input type="file" id="imageUpload" accept="image/*">
+            <p>Upload an image to start the puzzle</p>
+        </div>
+
+        <!-- Video element (hidden, used for MediaPipe input) -->
+        <video id="input_video" style="display: none;"></video>
+
+        <!-- Canvas for rendering AR experience -->
+        <canvas id="output_canvas"></canvas>
+    </div>
+
+    <!-- Main Logic -->
+    <script type="module" src="main.js"></script>
+</body>
+</html>
